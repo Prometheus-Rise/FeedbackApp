@@ -1,0 +1,34 @@
+name: .NET CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: backend
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-dotnet@v6
+        with:
+          dotnet-version: '10.0.x'
+          dotnet-quality: ga
+
+      - name: Restore dependencies
+        run: dotnet restore PrometheusRise.Monolith.slnx
+
+      - name: Build
+        run: dotnet build PrometheusRise.Monolith.slnx --configuration Release --no-restore
+
+      - name: Run tests
+        run: dotnet test PrometheusRise.Monolith.slnx --configuration Release --no-build

@@ -1,0 +1,15 @@
+<Solution>
+  <Folder Name="/backend/" />
+  <Folder Name="/backend/src/">
+    <Project Path="src/PrometheusRise.Monolith.Application.Abstractions/PrometheusRise.Monolith.Application.Abstractions.csproj" />
+    <Project Path="src/PrometheusRise.Monolith.Application/PrometheusRise.Monolith.Application.csproj" />
+    <Project Path="src/PrometheusRise.Monolith.Domain/PrometheusRise.Monolith.Domain.csproj" />
+    <Project Path="src/PrometheusRise.Monolith.Web/PrometheusRise.Monolith.Web.csproj" />
+  </Folder>
+  <Folder Name="/backend/src/Adapters/">
+    <Project Path="src/Adapters/PrometheusRise.Monolith.Persistance.PostgreSQL/PrometheusRise.Monolith.Persistance.PostgreSQL.csproj" />
+  </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="../compose.yaml" />
+  </Folder>
+</Solution>

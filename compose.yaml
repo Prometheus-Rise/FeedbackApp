@@ -1,0 +1,11 @@
+services:
+  prometheusrise.monolith.web:
+    image: prometheusrise.monolith.web
+    build:
+      context: .
+      dockerfile: backend/src/PrometheusRise.Monolith.Web/Dockerfile
+      args:
+        VERSION: "${VERSION:-dev}"
+        GIT_SHA: "${GIT_SHA:-unknown}"
+    labels:
+      deployment.environment.name: "${DEPLOYMENT_ENVIRONMENT:-development}"
