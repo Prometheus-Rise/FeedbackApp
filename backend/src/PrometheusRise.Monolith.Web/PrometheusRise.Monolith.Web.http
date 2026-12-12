@@ -1,0 +1,6 @@
+@PrometheusRise.Monolith.Web_HostAddress = http://localhost:5182
+
+GET {{PrometheusRise.Monolith.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
